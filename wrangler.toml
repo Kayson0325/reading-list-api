@@ -9,7 +9,7 @@ compatibility_flags = ["nodejs_compat"]
 # and put its id below.
 [[hyperdrive]]
 binding = "HYPERDRIVE"
-id = "00000000000000000000000000000000"
+id = "e673fa4521854f3f91abfe2075af6937"
 
 [observability]
 enabled = true
