@@ -1,0 +1,13 @@
+# Secrets and local values, never commit
+.dev.vars
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.wrangler/
+dist/
+
+# OS noise
+.DS_Store

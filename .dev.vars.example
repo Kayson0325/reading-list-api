@@ -1,0 +1,3 @@
+# Copy to .dev.vars and adjust. .dev.vars is gitignored.
+# Wrangler reads this to reach Postgres from the local Worker via Hyperdrive.
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://USER:PASSWORD@localhost:5433/reading_list

@@ -1,0 +1,15 @@
+name = "reading-list-api"
+main = "src/worker.ts"
+compatibility_date = "2026-08-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Local development: `wrangler dev` reads the connection string from
+# CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE, set in .dev.vars.
+# Production: create a Hyperdrive config with `wrangler hyperdrive create`
+# and put its id below.
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "00000000000000000000000000000000"
+
+[observability]
+enabled = true
